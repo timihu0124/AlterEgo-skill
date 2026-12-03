@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alter Ego skill"
+  short_description: "Reports and content drafts from real artist projects and media"
+  default_prompt: "Use $alter-ego-skill to analyze my attached project and media, then create an actionable Artist Action Report."
